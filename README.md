@@ -21,13 +21,21 @@
 
 
 
+## Assignment
+
+| Assignment | Topic | Notes |
+|---|---|---|
+| [Notebook](assignment/Jaber_Alsaikhan_2240006539.ipynb) · [Report](assignment/Jaber_Alsaikhan_2240006539_Report.pdf) | Counting Geometric Shapes | Grayscale conversion, inverse binary thresholding, morphological opening, and external contour detection with area filtering to count and number the shapes in `shapes_01.png` (8 detected, 8 expected) |
+
+
+
 ## Requirements
 
 - Python 3.x
-- `opencv-python`, `numpy`, `pillow`, `scipy`, `scikit-image`, `matplotlib`
+- `opencv-python`, `numpy`, `pillow`, `scipy`, `scikit-image`, `matplotlib`, `pandas` (assignment)
 
 ```bash
-pip install opencv-python numpy pillow scipy scikit-image matplotlib
+pip install opencv-python numpy pillow scipy scikit-image matplotlib pandas
 ```
 
 If the repository's `.venv` is set up, activate it first (`.venv\Scripts\activate` on Windows) before running the notebooks.
